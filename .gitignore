@@ -1,0 +1,12 @@
+# Godot
+.import/
+.export/
+*.uid
+
+# IDEs
+.idea/
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
