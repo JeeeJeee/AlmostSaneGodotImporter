@@ -2,14 +2,14 @@
 
 extends EditorPlugin
 
-var asgi_gltfExtension
+var gltfExtension
 
 func _enter_tree():
-	asgi_gltfExtension = asgi_gltfExtension.new()
-	GLTFDocument.register_gltf_document_extension(asgi_gltfExtension)
+	gltfExtension = asgi_gltfExtension.new()
+	GLTFDocument.register_gltf_document_extension(gltfExtension)
 	pass
 
 
 func _exit_tree():
-	GLTFDocument.unregister_gltf_document_extension(asgi_gltfExtension)
+	GLTFDocument.unregister_gltf_document_extension(gltfExtension)
 	pass
