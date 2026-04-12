@@ -1,5 +1,6 @@
 Almost Sane Godot Importer
 ---
+_The godot counterpart to the [exporter addon for blender](https://github.com/JeeeJeee/AlmostSaneGodotExporter)  
+Adds a gltf document extension that handles importing_
 
-The godot counterpart to the [exporter addon for blender](https://github.com/JeeeJeee/AlmostSaneGodotExporter)  
-Adds a gltf document extension that handles importing
+#### Tested with Godot version 4.4.1
